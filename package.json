@@ -1,0 +1,28 @@
+{
+  "name": "rr7-nobuild",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "build:pglite": "tsx pglite/build.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.3.14",
+    "@react-router/dev": "7.11.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-router": "7.11.0"
+  },
+  "devDependencies": {
+    "@swc/core": "1.15.8",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.5",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.27.2",
+    "nodemon": "3.1.11",
+    "tsx": "4.21.0",
+    "typescript": "~5.9.3",
+    "vite": "7.3.0"
+  }
+}
